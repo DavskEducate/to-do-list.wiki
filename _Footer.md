@@ -1,0 +1,1 @@
+Copyright 2020 Davsk Ltd Co, Appropriate Application of Advanced Technology

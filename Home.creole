@@ -1,0 +1,5 @@
+Welcome to the to-do-list wiki!
+
+The project is currently Alpha.
+
+Devs will need to have specific tools installed.
